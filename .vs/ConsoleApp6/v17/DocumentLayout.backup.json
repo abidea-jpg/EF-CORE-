@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\data\\datadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\data\\datadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\migrations\\20251030113054_tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\migrations\\20251030113054_tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|c:\\users\\abidea\\source\\repos\\consoleapp6\\consoleapp6\\consoleapp6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{234EAA85-9EC3-4433-A675-0F5EF8581787}|ConsoleApp6\\ConsoleApp6.csproj|solutionrelative:consoleapp6\\consoleapp6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251030113054_tables.cs",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Migrations\\20251030113054_tables.cs",
+              "RelativeDocumentMoniker": "ConsoleApp6\\Migrations\\20251030113054_tables.cs",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Migrations\\20251030113054_tables.cs",
+              "RelativeToolTip": "ConsoleApp6\\Migrations\\20251030113054_tables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:31:25.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Data\\DataDbContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp6\\Data\\DataDbContext.cs",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Data\\DataDbContext.cs",
+              "RelativeToolTip": "ConsoleApp6\\Data\\DataDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:21:03.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsoleApp6.csproj",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\ConsoleApp6.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp6\\ConsoleApp6.csproj",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\ConsoleApp6.csproj",
+              "RelativeToolTip": "ConsoleApp6\\ConsoleApp6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T11:20:28.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "ConsoleApp6\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Models\\Teacher.cs",
+              "RelativeToolTip": "ConsoleApp6\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:17:56.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "ConsoleApp6\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Models\\Student.cs",
+              "RelativeToolTip": "ConsoleApp6\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:17:48.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp6\\Program.cs",
+              "ToolTip": "C:\\Users\\abidea\\source\\repos\\ConsoleApp6\\ConsoleApp6\\Program.cs",
+              "RelativeToolTip": "ConsoleApp6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T11:17:27.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
